@@ -1,0 +1,156 @@
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url(images/background1.jpeg);
+    background-repeat: no-repeat;
+    background-size: 400px 600px;
+    background-position: top;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
+}
+
+
+
+
+.box1 {
+    width: 300px;
+    position: relative;
+    left: 1vw;
+    top: 22vh;
+
+    padding: 10px;
+}
+
+#h1 {
+    text-align: end;
+    font-weight: bold;
+    color: rgb(126, 53, 19);
+}
+
+#p1 {
+
+    font-weight: bold;
+    color: rgb(126, 53, 19);
+    text-align: end;
+
+}
+#pn{
+    font-weight: bold;
+    font-size: 0.7rem;
+    
+    
+}
+
+#p2 {
+
+    font-weight: bold;
+    color: rgb(126, 53, 19);
+    text-align: end;
+
+}
+
+.box2 {
+
+
+    display: flex;
+
+}
+
+#p3 {
+    font-weight: bold;
+    font-size: 0.8rem;
+    color: rgb(126, 53, 19);
+}
+
+#p4 {
+    font-weight: bold;
+    font-size: 0.8rem;
+    color: rgb(126, 53, 19);
+}
+
+.div1 {
+    width: 80%;
+}
+
+.box3 {
+    display: flex;
+}
+
+#p5 {
+    width: 90%;
+    font-weight: bold;
+    color: rgb(126, 53, 19);
+    font-size: 0.8rem;
+}
+
+#p6 {
+    font-weight: bold;
+    color: rgb(126, 53, 19);
+    font-size: 0.8rem;
+}
+
+#box5 {
+    width: 80%;
+    height: 30px;
+    display: flex;
+    align-items:end;
+    justify-content: end;
+   
+}
+
+.a1 {
+    color: #7e3513;
+}
+
+#span1 {
+    font-size: 0.8rem;
+    color: rgb(239, 59, 36);
+}
+
+@media screen and (min-width: 768px) {
+    .box1 {
+        width: 300px;
+        position: relative;
+        left: 1vw;
+        top: 18vh;
+      
+        padding: 10px;
+    }
+
+    #h1 {
+        font-size: 1.5rem;
+        text-align: end;
+        padding-right: 20px;
+        font-weight: bold;
+        color: rgb(126, 53, 19);
+    }
+
+}
+
+@media screen and (min-width:992px) {
+    .box1 {
+        width: 300px;
+        position: relative;
+        left: 1vw;
+        top: 22vh;
+     
+        padding-right: 20px;
+    }
+
+    #h1 {
+        font-size: 1.5rem;
+        text-align: end;
+        padding-right: 20px;
+        font-weight: bold;
+        color: rgb(126, 53, 19);
+    }
+}
